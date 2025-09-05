@@ -1566,4 +1566,10 @@ nav[aria-label="breadcrumb"] {
   background-color: #157347 !important;
 }
 
+.job-title {
+    font-size: 1.2rem;   /* Slightly larger than normal text */
+    margin: 0 0 5px;
+    font-weight: bold;   /* Makes it visually dominant */
+}
+
 
