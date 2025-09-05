@@ -131,7 +131,7 @@ strong {
   SECTION               
 -----------------------------------------*/
 .section-padding {
-  padding-top: 100px;
+  padding-top: 120px;
   padding-bottom: 100px;
 }
 
@@ -981,8 +981,8 @@ nav[aria-label="breadcrumb"] {
   JOB              
 -----------------------------------------*/
 .recent-jobs-bottom .custom-btn {
-  font-size: var(--h5-font-size);
-  padding: 25px 50px;
+  font-size: var(--h4-font-size);
+  padding: 30px 60px;
 }
 
 .job-listings-page .hero-form .badge:hover {
@@ -1007,7 +1007,7 @@ nav[aria-label="breadcrumb"] {
 }
 
 .job-thumb p {
-  font-size: 18px;
+  font-size: 20px;
 }
 
 .job-thumb .badge {
@@ -1567,7 +1567,7 @@ nav[aria-label="breadcrumb"] {
 }
 
 .job-title {
-    font-size: 1.2rem;   /* Slightly larger than normal text */
+    font-size: 1.4rem;   /* Slightly larger than normal text */
     margin: 0 0 5px;
     font-weight: bold;   /* Makes it visually dominant */
 }
