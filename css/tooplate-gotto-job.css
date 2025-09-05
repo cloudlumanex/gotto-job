@@ -1581,5 +1581,12 @@ nav[aria-label="breadcrumb"] {
     text-transform: uppercase; /* ensures REMOTE stays capital */
 }
 
+.posted-date {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+
 
 
