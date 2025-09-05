@@ -1587,6 +1587,20 @@ nav[aria-label="breadcrumb"] {
   margin-top: 5px;
 }
 
+.btn-apply {
+    background-color: #28a745; /* bright green */
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-apply:hover {
+    background-color: #218838; /* slightly darker green on hover */
+}
+
 
 
 
