@@ -1,5 +1,4 @@
-/*
-
+/*.
 Tooplate 2134 Gotto Job
 
 https://www.tooplate.com/view/2134-gotto-job
@@ -1571,5 +1570,16 @@ nav[aria-label="breadcrumb"] {
     margin: 0 0 5px;
     font-weight: bold;   /* Makes it visually dominant */
 }
+
+.badge-remote {
+    background-color: #28a745;  /* green pill for visibility */
+    color: #fff;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 50px; /* makes it pill-shaped */
+    font-size: 0.8rem;
+    text-transform: uppercase; /* ensures REMOTE stays capital */
+}
+
 
 
