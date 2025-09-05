@@ -1588,7 +1588,7 @@ nav[aria-label="breadcrumb"] {
 }
 
 .btn-apply {
-    background-color: #28a745; /* bright green */
+    background-color: hsl(39, 61%, 41%); /* bright green */
     color: white;
     padding: 0.5rem 1rem;
     border-radius: 0.25rem;
@@ -1598,7 +1598,7 @@ nav[aria-label="breadcrumb"] {
 }
 
 .btn-apply:hover {
-    background-color: #218838; /* slightly darker green on hover */
+    background-color: hsl(41, 47%, 26%); /* slightly darker green on hover */
 }
 
 
